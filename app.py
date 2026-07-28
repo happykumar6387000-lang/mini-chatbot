@@ -9,8 +9,11 @@ from nltk.corpus import stopwords
 from nltk.stem import PorterStemmer
 
 # Download NLTK Data
-nltk.download('punkt')
-nltk.download('stopwords')
+nltk.download("punkt")
+nltk.download("punkt_tab")
+nltk.download("stopwords")
+nltk.download("wordnet")
+nltk.download("omw-1.4")
 
 # Page Configuration
 
